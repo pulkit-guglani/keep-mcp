@@ -10,6 +10,8 @@
     "build": "tsc",
     "dev": "tsx src/index.ts",
     "start": "node dist/index.js",
+    "server": "node dist/server.js",
+    "dev:server": "tsx src/server.ts",
     "prepare": "npm run build"
   },
   "keywords": [],
@@ -19,8 +21,10 @@
   "dependencies": {
     "@maxim_mazurok/gapi.client.keep-v1": "^0.1.20250916",
     "@modelcontextprotocol/sdk": "^1.18.2",
+    "@types/express": "^5.0.3",
     "@types/node": "^24.5.2",
     "dotenv": "^17.2.2",
+    "express": "^5.1.0",
     "google-auth-library": "^10.3.0",
     "googleapis": "^160.0.0",
     "tsx": "^4.20.6",
