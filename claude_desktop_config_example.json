@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "google-keep": {
+      "command": "node",
+      "args": ["C:/Users/pulkit/Desktop/google_notes_mcp/mcp/dist/index.js"],
+      "env": {
+        "GOOGLE_CLIENT_ID": "your-client-id-here.apps.googleusercontent.com",
+        "GOOGLE_CLIENT_SECRET": "your-client-secret-here",
+        "GOOGLE_REDIRECT_URI": "http://localhost"
+      }
+    }
+  }
+}
